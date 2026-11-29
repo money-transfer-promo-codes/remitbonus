@@ -1,2 +1,2 @@
-# remitbonus
-Money Transfer Promo Codes, Referral Bonuses &amp; Welcome Offers. Discover XE, Wise, WorldRemit, LemFi, ACE, Sendwave, Ria, ibani, NALA and Pesa discount codes, coupons and referral rewards.
+# RemitBonus
+Upload all ten packages into the same repository root. 47 regional variants plus international page per provider. Offers are conditional.
