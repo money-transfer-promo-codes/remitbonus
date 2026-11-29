@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://money-transfer-promo-codes.github.io/remitbonus/sitemap.xml
